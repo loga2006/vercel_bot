@@ -1,0 +1,8 @@
+{
+  "name": "Chennai Flood Watch",
+  "description": "A community-driven flood management and reporting system for Chennai residents and municipal workers, featuring AI-powered report analysis and gamified flood credits.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
